@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        // Target modern Node.js (v18+) with native ESM support
+        "target": "ES2022",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+
+        // Output compiled JS to ./dist directory
+        "outDir": "./dist",
+        "rootDir": "./src",
+
+        // Strict type safety — important for production-quality code
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+
+        // Useful for debugging: source maps for stack traces
+        "sourceMap": true,
+        "declaration": true
+    },
+    "include": ["src/**/*"],
+    "exclude": ["node_modules", "dist"]
+}
